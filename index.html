@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sai Pavan Nagendra — Portfolio</title>
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Devicon icons (for skills) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #0f172a; /* dark indigo background */
+      --card: #0b1220;
+      --muted: #9aa7c7;
+      --accent1: #6d28d9; /* indigo */
+      --accent2: #ec4899; /* pink */
+      --glass: rgba(255,255,255,0.04);
+    }
+    html,body{height:100%;}
+    body{
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, rgba(13,18,39,1) 0%, rgba(8,11,22,1) 100%);
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding-top: 56px;
+    }
+
+    /* Header */
+    #header{
+      position: fixed;
+      top:0;
+      left:0;
+      right:0;
+      z-index:1030;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(90deg, rgba(10,12,25,0.6), rgba(10,12,25,0.35));
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+    #header .container{display:flex;align-items:center;justify-content:space-between;padding:0.6rem 1rem;}
+    #header h1{font-size:1.1rem;margin:0;font-weight:800;letter-spacing:0.4px;color:white}
+    #header h2{margin:0;color:var(--muted);font-weight:500;font-size:.9rem}
+
+    /* Hero */
+    .hero{
+      max-width:1100px;
+      margin: 4rem auto 2rem;
+      padding: 2rem;
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(13,15,30,0.45), rgba(8,10,18,0.5));
+      box-shadow: 0 6px 30px rgba(6,8,20,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .logo-badge{
+      width:88px;height:88px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+      background: linear-gradient(135deg,var(--accent1),var(--accent2));
+      font-weight:800;color:white;font-size:26px;
+      box-shadow: 0 6px 18px rgba(109,40,217,0.18);
+    }
+
+    .typed {
+      color: white;
+      font-weight:600;
+    }
+
+    a.btn-accent{
+      background: linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:white;border:0;padding:.55rem .9rem;border-radius:10px;
+      box-shadow: 0 8px 24px rgba(109,40,217,0.12);
+    }
+
+    /* sections */
+    section { padding: 3rem 0; }
+    .section-title h2 { color: white; font-weight:700; }
+    .section-title p { color:var(--muted); margin:0; }
+
+    .card-glass{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.03);
+      padding:1.2rem;border-radius:12px;color:#dbe8ff;
+    }
+
+    .skill-chip{ display:inline-block;padding:.35rem .6rem;border-radius:999px;background:rgba(255,255,255,0.03);margin:.2rem .3rem;color:var(--muted);font-size:.88rem}
+
+    .portfolio-item img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .portfolio-info h4{margin:.5rem 0 0; font-weight:700}
+    .portfolio-info p{color:var(--muted);margin:0;font-size:.9rem}
+
+    footer{padding:2rem 0;color:var(--muted);text-align:center}
+
+    /* small screens tweak */
+    @media (max-width:767px){
+      .hero{margin: 5.2rem 1rem 1rem;padding:1rem}
+      .logo-badge{width:68px;height:68px;font-size:20px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:.9rem">
+        <div class="logo-badge">SPN</div>
+        <div>
+          <h1>Sai Pavan Nagendra</h1>
+          <h2>Java Full Stack Developer · AI / ML Enthusiast</h2>
+        </div>
+      </div>
+
+      <nav>
+        <a class="me-3 text-decoration-none" href="#about" style="color:var(--muted)">About</a>
+        <a class="me-3 text-decoration-none" href="#resume" style="color:var(--muted)">Resume</a>
+        <a class="me-3 text-decoration-none" href="#portfolio" style="color:var(--muted)">Projects</a>
+        <a class="me-3 text-decoration-none" href="#contact" style="color:var(--muted)">Contact</a>
+        <a class="btn-accent" href="mailto:spnagendrachittiprolu@gmail.com">Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero / Intro -->
+    <div class="hero d-flex gap-4 align-items-center">
+      <div class="me-3 d-none d-md-block">
+        <div class="logo-badge">SPN</div>
+      </div>
+
+      <div style="flex:1">
+        <h3 style="margin:0;color:#fff;font-weight:800;font-size:1.6rem">Hi — I'm <span style="color:var(--accent2)">Sai Pavan Nagendra</span></h3>
+        <p style="color:var(--muted);margin-top:.35rem;max-width:780px">
+          Recent B.Tech graduate in Computer Science (2025) with hands-on experience in Full Stack development and Machine Learning.
+          I build web apps and ML prototypes — particularly medical imaging (RetinaGAN), prediction systems, and end-to-end production pipelines.
+        </p>
+
+        <p class="mt-3">
+          <span class="me-2 typed" id="typed-output"></span>
+          <a class="btn btn-sm btn-outline-light ms-3" href="https://github.com/SaipavanNagendra" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+          <a class="btn btn-sm btn-outline-light ms-2" href="https://www.linkedin.com/in/saipavannagendra/" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- About + Skills columns -->
+    <section id="about">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4">
+          <div class="card-glass">
+            <h5 style="margin:0 0 .5rem 0">Contact</h5>
+            <p style="margin:0;color:var(--muted)">Jaggayyapeta, Andhra Pradesh, India</p>
+            <p style="margin:.25rem 0 0 0;color:#dbe8ff"><strong>Email</strong><br>
+              <a href="mailto:spnagendrachittiprolu@gmail.com" style="color:#cfe3ff">spnagendrachittiprolu@gmail.com</a></p>
+
+            <hr style="border-color: rgba(255,255,255,0.03)">
+
+            <h6 style="margin-bottom:.5rem">Skills</h6>
+            <div>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">Spring Boot</span>
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">HTML/CSS</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">Jenkins</span>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.03)">
+
+            <h6 style="margin-bottom:.5rem">Interests</h6>
+            <div style="color:var(--muted)">Medical Imaging · Computer Vision · MLOps · Full Stack Web</div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="card-glass">
+            <h4 style="margin-bottom:.5rem">About</h4>
+            <p style="color:var(--muted)">
+              I graduated with a B.Tech in Computer Science (2025) from Dhanekula Institute of Engineering and Technology (CGPA 8.13).
+              I enjoy end-to-end development — from designing REST APIs and backend services in Java/Spring Boot to building React frontends and deploying ML models to production. My final year project focused on retinal disease detection using GANs (RetinaGAN), and I have internship experience working on ML and full-stack projects.
+            </p>
+
+            <hr style="border-color: rgba(255,255,255,0.03)">
+
+            <h5 style="margin-top:0.8rem">Experience</h5>
+
+            <div class="mb-3">
+              <strong>Java Full Stack Developer Trainee</strong> — Naresh I Technologies<br>
+              <small style="color:var(--muted)">May 2025 – Oct 2025</small>
+              <ul style="margin-top:.5rem;color:var(--muted)">
+                <li>Completed an intensive full-stack training covering Java, Spring Boot, ReactJS, and DevOps tooling.</li>
+                <li>Built and deployed sample web applications; practiced CI/CD with Docker and Jenkins.</li>
+              </ul>
+            </div>
+
+            <div class="mb-3">
+              <strong>AI/ML Intern</strong> — BlackBucks / IIDT (Remote)<br>
+              <small style="color:var(--muted)">May 2024 – Jul 2024</small>
+              <ul style="margin-top:.5rem;color:var(--muted)">
+                <li>Worked on classification and prediction models; improved accuracy using feature engineering and hyperparameter tuning.</li>
+                <li>Built a Random Forest-based IPL outcome predictor with visualized results.</li>
+              </ul>
+            </div>
+
+            <div class="mb-3">
+              <strong>Machine Learning Intern</strong> — Codegnan IT Solutions<br>
+              <small style="color:var(--muted)">May 2023 – Jul 2023</small>
+              <ul style="margin-top:.5rem;color:var(--muted)">
+                <li>Developed regression models for price prediction and automated data preprocessing pipelines.</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume">
+      <div class="section-title text-center mb-4">
+        <h2>Resume</h2>
+        <p>Education & Courses</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-glass">
+            <h5>Education</h5>
+            <p style="margin:0;color:var(--muted)"><strong>Dhanekula Institute of Engineering and Technology</strong><br>
+              B.Tech — Computer Science & Engineering (2021–2025) • CGPA: 8.13</p>
+            <hr style="border-color: rgba(255,255,255,0.03)">
+            <h6>Relevant Courses</h6>
+            <ul style="color:var(--muted)">
+              <li>Data Structures & Algorithms</li>
+              <li>Machine Learning & Pattern Recognition</li>
+              <li>Database Systems & Operating Systems</li>
+              <li>Probability, Statistics and Linear Algebra</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card-glass">
+            <h5>Certifications & Training</h5>
+            <ul style="color:var(--muted)">
+              <li>Java Full Stack Development (Naresh I Technologies)</li>
+              <li>Various ML / Data Science projects and internships</li>
+            </ul>
+
+            <hr style="border-color: rgba(255,255,255,0.03)">
+
+            <h6>Download</h6>
+            <a class="btn btn-sm btn-outline-light" href="#" onclick="alert('Attach your resume PDF path to this link')">Resume (PDF)</a>
+            <a class="btn btn-sm btn-outline-light ms-2" href="https://github.com/SaipavanNagendra" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="portfolio">
+      <div class="section-title text-center mb-4">
+        <h2>Projects</h2>
+        <p>Selected work (links to repos / live demos)</p>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card-glass portfolio-item">
+            <img src="https://images.unsplash.com/photo-1526378728424-8b0f0f3f0a03?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b7b7a3a3f8f1b7c" alt="RetinaGAN">
+            <div class="portfolio-info mt-2">
+              <h4><a href="https://github.com/SaipavanNagendra/Retina-Project" target="_blank" style="color:#fff;text-decoration:none">RetinaGAN — Retinal Disease Detection</a></h4>
+              <p>GAN-based model and preprocessing pipeline for retinal scans (final year project).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card-glass portfolio-item">
+            <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f2f3b6c5f8b3d9f" alt="Ecommerce">
+            <div class="portfolio-info mt-2">
+              <h4><a href="https://github.com/SaipavanNagendra/ecommerce" target="_blank" style="color:#fff;text-decoration:none">E-commerce (MERN)</a></h4>
+              <p>Full-stack e-commerce application — product listing, cart, auth, and payments integration.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card-glass portfolio-item">
+            <img src="https://images.unsplash.com/photo-1526378728424-8b0f0f3f0a03?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b7b7a3a3f8f1b7c" alt="IPL Predictor">
+            <div class="portfolio-info mt-2">
+              <h4><a href="https://ipl-match-predictor.streamlit.app/" target="_blank" style="color:#fff;text-decoration:none">IPL Winner Prediction</a></h4>
+              <p>Random Forest model with a simple UI for match outcome prediction and model visualization.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-title text-center mb-4">
+        <h2>Contact</h2>
+        <p>Let's build something together — say hi!</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-glass">
+            <h5>Reach out</h5>
+            <p style="color:var(--muted)">Email: <a href="mailto:spnagendrachittiprolu@gmail.com" style="color:#cfe3ff">spnagendrachittiprolu@gmail.com</a></p>
+            <p style="color:var(--muted)">Location: Jaggayyapeta, Andhra Pradesh, India</p>
+            <div class="mt-3">
+              <a class="btn btn-outline-light me-2" href="https://github.com/SaipavanNagendra" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+              <a class="btn btn-outline-light" href="https://www.linkedin.com/in/saipavannagendra/" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card-glass">
+            <h5>Message me</h5>
+            <!-- Formspree example — replace URL with your Formspree ID or use your preferred backend -->
+            <form action="https://formspree.io/f/mkgwwoon" method="POST">
+              <div class="mb-2">
+                <input class="form-control bg-transparent text-white" type="text" name="name" placeholder="Your name" required>
+              </div>
+              <div class="mb-2">
+                <input class="form-control bg-transparent text-white" type="email" name="email" placeholder="Email" required>
+              </div>
+              <div class="mb-2">
+                <input class="form-control bg-transparent text-white" type="text" name="subject" placeholder="Subject" required>
+              </div>
+              <div class="mb-2">
+                <textarea class="form-control bg-transparent text-white" name="message" placeholder="Message" rows="4" required></textarea>
+              </div>
+              <div>
+                <button class="btn-accent" type="submit">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Sai Pavan Nagendra — Built with HTML & Bootstrap</div>
+    </footer>
+
+  </main>
+
+  <!-- Scripts: Bootstrap JS and dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Typed.js (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <script>
+    // fill year
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // typed.js for hero roles
+    new Typed('#typed-output', {
+      strings: [
+        'Java Full Stack Developer',
+        'AI / ML Enthusiast',
+        'MLOps Practitioner',
+        'RetinaGAN (Medical AI)'
+      ],
+      typeSpeed: 60,
+      backSpeed: 35,
+      backDelay: 1800,
+      loop: true
+    });
+
+    // Optional: smooth scroll for in-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        const id = this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    });
+  </script>
+</body>
+</html>
